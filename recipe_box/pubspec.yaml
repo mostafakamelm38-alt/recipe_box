@@ -1,0 +1,30 @@
+name: recipe_box
+description: Recipe Box - a small Flutter recipes app built with go_router, dio, Riverpod and shared_preferences.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  # State management: providers + ConsumerWidget + ref.watch
+  flutter_riverpod: ^2.5.1
+  # Navigation with a redirect guard
+  go_router: ^14.2.0
+  # HTTP client used only inside services/recipe_service.dart
+  dio: ^5.4.3
+  # Local storage for login state, favorites and theme mode
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
